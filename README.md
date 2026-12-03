@@ -58,6 +58,7 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 5. Plot a graph of load resistance RL (x-axis) versus output voltage Vo (y-axis).
 
 ## CIRCUIT DIAGRAM
+<img width="703" height="253" alt="599263134-7ad4e03f-0aea-4d6b-ac17-e0ccd23939f5" src="https://github.com/user-attachments/assets/42057807-c9b5-409d-b5b9-f1ffbe42c5df" />
 
 ### A. Line regulation
 
@@ -66,6 +67,7 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 **Figure 1:** Zener voltage regulator – line regulation
 
 ### B. Load regulation
+<img width="660" height="292" alt="599263243-2ca41db7-f160-4d41-a52b-7f0e878ea033" src="https://github.com/user-attachments/assets/b40af772-6c54-4e21-b4f8-ed00389fdded" />
 
 *[ Insert the load regulation circuit diagram here ]*
 
@@ -76,6 +78,7 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 Build the Zener regulator circuit in Proteus using the 1N4735A, the series resistor and the load. Vary the input voltage (line regulation) and the load resistance (load regulation), and paste screenshots showing the meter readings.
 
 ### A. Line regulation – simulation
+![Uploading 599264463-872afe75-2062-4d15-a40a-e73d736d7758.png…]()
 
 *[ Paste the Proteus line regulation simulation screenshot here ]*
 
